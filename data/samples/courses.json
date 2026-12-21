@@ -1,0 +1,19 @@
+{
+  "_id": "crs-adb-2026f-01",
+  "code": "ADB301",
+  "title": "Advanced Databases",
+  "term": "2026-Fall",
+  "instructorIds": [
+    "ins-001"
+  ],
+  "materials": [
+    {
+      "_id": "mat-001",
+      "title": "Document modeling slides",
+      "fileUrl": "https://files.example.edu/adb/modeling.pdf",
+      "publishedAt": {
+        "$date": "2026-09-07T08:00:00Z"
+      }
+    }
+  ]
+}

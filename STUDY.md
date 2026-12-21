@@ -6,7 +6,7 @@ Scale figures, hard limits and resubmission rules are design assumptions.
 
 ## Decisions to understand
 
-1. A course is one semester offering; a new term creates a new document.
+1. A course is one trimester offering; a new term creates a new document.
 2. Enrollment is queried by student and by course, so it is separate.
 3. Materials are embedded metadata with a hard limit of 200; files are external.
 4. Assignments are separate for course lists and direct access.
@@ -27,8 +27,5 @@ Scale figures, hard limits and resubmission rules are design assumptions.
 - What happens when two writers use the same submission version?
 - Which copies can become stale, and how do you maintain them?
 - Why is lookup reasonable for a roster but avoided for the course dashboard?
-- Why might Computed provide only a modest gain at 500 progress reads per day?
+- When would the 500 progress requests share cached counts within one minute?
 - What changes if every progress count must be immediately exact?
-
-The AI usage section remains a placeholder until the student reviews and
-revises the draft. This guide does not claim the student has defended it.

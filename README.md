@@ -3,7 +3,7 @@
 University learning platform data modeling for Advanced Databases (NoSQL).
 Individual project by Orynbassar Adilgereiuly.
 
-[Read the Assignment 3 report](docs/a3/A3_Adilgereiuly_Orynbassar_GROUP.pdf)
+[Read the Assignment 3 report](docs/a3/A3_Adilgereiuly_Orynbassar_BDA-2510.pdf)
 
 The university enrolls students and assigns instructors. Students access
 materials and assignments and submit work. Instructors publish content,
@@ -13,7 +13,7 @@ review submissions and assign grades. All samples are synthetic.
 
 Seven domain entities become six collections. Learning-material metadata is
 embedded in courses. Enrollments, assignments and submissions remain separate.
-Each course represents one semester offering. Submission replacement updates
+Each course represents one trimester offering. Submission replacement updates
 one current record per student-assignment pair and uses a version field.
 
 Extended Reference supports course cards. Computed supports cached assignment
@@ -47,7 +47,3 @@ Samples are individual illustrative documents, not a full dataset. The
 assignment counters describe a larger dataset and cannot be reproduced from
 one sample per collection. `$date` wrappers represent BSON dates in Extended
 JSON. The first query changes the sample submission; use a disposable database.
-
-Before submission: add the group code, replace `GROUP` in the PDF filename,
-complete the AI usage placeholder after reviewing the draft, and give the
-instructor read access to this private repository. No LMS submission was made.

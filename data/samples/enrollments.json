@@ -1,0 +1,14 @@
+{
+  "_id": "enr-001",
+  "studentId": "stu-001",
+  "courseId": "crs-adb-2026f-01",
+  "term": "2026-Fall",
+  "status": "active",
+  "enrolledAt": {
+    "$date": "2026-09-01T08:00:00Z"
+  },
+  "courseSummary": {
+    "code": "ADB301",
+    "title": "Advanced Databases"
+  }
+}
