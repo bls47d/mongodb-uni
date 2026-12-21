@@ -1,0 +1,16 @@
+{
+  "_id": "sub-001",
+  "studentId": "stu-001",
+  "assignmentId": "asg-003",
+  "fileUrl": "https://files.example.edu/submissions/stu-001-a3.pdf",
+  "submittedAt": {
+    "$date": "2026-09-25T16:40:00Z"
+  },
+  "version": 1,
+  "grading": {
+    "status": "ungraded",
+    "score": null,
+    "feedback": "",
+    "published": false
+  }
+}

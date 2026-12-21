@@ -1,0 +1,18 @@
+{
+  "_id": "asg-003",
+  "courseId": "crs-adb-2026f-01",
+  "title": "Document data modeling",
+  "instructions": "Design and justify a university learning platform model.",
+  "deadline": {
+    "$date": "2026-09-25T18:00:00Z"
+  },
+  "status": "published",
+  "stats": {
+    "expected": 60,
+    "submitted": 48,
+    "graded": 35,
+    "updatedAt": {
+      "$date": "2026-09-25T17:00:00Z"
+    }
+  }
+}
