@@ -1,24 +1,28 @@
 # mongodb-uni
 
-University learning platform data modeling for Advanced Databases (NoSQL).
-Individual project by Orynbassar Adilgereiuly.
+Data model for a university learning platform.\
+An individual Advanced Databases (NoSQL) project by Orynbassar Adilgereiuly.
 
 [Read the Assignment 3 report](docs/a3/A3_Adilgereiuly_Orynbassar_BDA-2510.pdf)
 
-The university enrolls students and assigns instructors. Students access
-materials and assignments and submit work. Instructors publish content,
-review submissions and assign grades. All samples are synthetic.
+The university enrolls students and assigns instructors.\
+Students access course materials and submit assignments.\
+Instructors publish materials, review submissions, and assign grades.\
+All sample documents are synthetic.
 
 ## Design
 
-Seven domain entities become six collections. Learning-material metadata is
-embedded in courses. Enrollments, assignments and submissions remain separate.
-Each course represents one trimester offering. Submission replacement updates
-one current record per student-assignment pair and uses a version field.
+Seven domain entities map to six MongoDB collections.\
+Each course is a one-trimester offering with embedded material metadata.\
+Enrollments, assignments, and submissions use separate collections.
 
-Extended Reference supports course cards. Computed supports cached assignment
-progress. The three priority query examples avoid lookups; a separate course
-roster example demonstrates a justified lookup between enrollments and students.
+Each student has one current submission per assignment.\
+Replacing that submission updates the same record and uses a version field.
+
+Extended Reference supports course cards.\
+Computed caches assignment progress.\
+The three priority queries run without joins.\
+The course roster uses `$lookup` to join enrollments with students.
 
 ### Domain relationships
 
@@ -30,20 +34,20 @@ roster example demonstrates a justified lookup between enrollments and students.
 
 ## Files
 
-- `docs/a3/`: report, ERD and CRD, including PNG and vector PDF diagrams.
-- `data/samples/`: one Extended JSON document per collection.
-- `queries/`: top-three operation examples, roster lookup and planned indexes.
-- `tools/verify_samples.py`: offline sample checks.
-- `STUDY.md`: questions and assumptions to review.
+- [Report and diagrams](docs/a3) · ERD and CRD in PNG and vector PDF
+- [Sample data](data/samples) · One Extended JSON document per collection
+- [Queries](queries) · Three priority operations, roster lookup, and planned indexes
+- [Sample checker](tools/verify_samples.py) · Offline validation
+- [Study notes](STUDY.md) · Questions and assumptions to review
 
 ## Status
 
-Run `python3 tools/verify_samples.py` from the repository root. Offline checks
-cover JSON, references, date wrappers and selected bounds. They do not prove
-MongoDB execution or performance. Queries and indexes have not been run on a
-server. Frequencies and latency targets are planning assumptions.
+Run `python3 tools/verify_samples.py` from the repository root.\
+The offline checks cover JSON, references, date wrappers, and selected bounds.\
+Queries and indexes still need server testing for execution and performance.\
+Query frequencies and latency targets are planning assumptions.
 
-Samples are individual illustrative documents, not a full dataset. The
-assignment counters describe a larger dataset and cannot be reproduced from
-one sample per collection. `$date` wrappers represent BSON dates in Extended
-JSON. The first query changes the sample submission; use a disposable database.
+Each collection has one sample document.\
+The assignment counters describe a larger dataset.\
+Use a disposable database because the first query changes a sample submission.\
+In Extended JSON, `$date` wrappers represent BSON dates.
